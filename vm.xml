@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<voicemail xmlns="http://www.innovaphone.com/xsd/voicemail6.xsd" _ver="VM-60114">
+<voicemail xmlns="https://www.innovaphone.com/xsd/voicemail6.xsd" _ver="VM-60114">
     <!-- =======================Answering Machine================================= -->
     <function define="AnsweringMachine">
         <assign out="$sub" value="$usrdir"/>
